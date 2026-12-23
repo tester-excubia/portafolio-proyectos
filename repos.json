@@ -1,0 +1,514 @@
+[
+    {
+        "name":  "excubia",
+        "description":  "Excubia: un agente principal que trabaja por ti en tu PC, controlado desde el móvil",
+        "url":  "https://github.com/maxiusofmaximus/excubia",
+        "homepage":  null,
+        "language":  "Rust",
+        "stars":  0
+    },
+    {
+        "name":  "aletheia-demo",
+        "description":  "Aletheia · Ecos de la Caverna | Presentación para familias y docentes",
+        "url":  "https://github.com/maxiusofmaximus/aletheia-demo",
+        "homepage":  "https://maxiusofmaximus.github.io/aletheia-demo/",
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "MaxAppsHub",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/MaxAppsHub",
+        "homepage":  null,
+        "language":  "Rust",
+        "stars":  0
+    },
+    {
+        "name":  "nexus-engine",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/nexus-engine",
+        "homepage":  null,
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "KaplayEngine",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/KaplayEngine",
+        "homepage":  null,
+        "language":  "TypeScript",
+        "stars":  0
+    },
+    {
+        "name":  "ConsoleEngine",
+        "description":  "A .NET 8 framework for building terminal / CLI games with pixel-art sprites, Markdown localisation, animation, and player-editable content.",
+        "url":  "https://github.com/maxiusofmaximus/ConsoleEngine",
+        "homepage":  "https://maxiusofmaximus.github.io/ConsoleEngine",
+        "language":  "C#",
+        "stars":  0
+    },
+    {
+        "name":  "NMC-Total",
+        "description":  "Aplicación para detección de redes en tiempo real con búsqueda en Virus Total",
+        "url":  "https://github.com/maxiusofmaximus/NMC-Total",
+        "homepage":  "https://nmc-total.vercel.app",
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "atlas-os",
+        "description":  "Atlas OS - Agent Engineering Operating System. Tauri 2 + Rust + SvelteKit single-binary AEOS with HUD Mission Control, Kernel Bus, journal, profiles, skills and LSP host. Headless CLI shares the same Rust core.",
+        "url":  "https://github.com/maxiusofmaximus/atlas-os",
+        "homepage":  null,
+        "language":  "Rust",
+        "stars":  0
+    },
+    {
+        "name":  "ArkASA-Servidor-Dedicado",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/ArkASA-Servidor-Dedicado",
+        "homepage":  null,
+        "language":  "Rust",
+        "stars":  0
+    },
+    {
+        "name":  "winget-pkgs",
+        "description":  "The Microsoft community Windows Package Manager manifest repository",
+        "url":  "https://github.com/maxiusofmaximus/winget-pkgs",
+        "homepage":  "",
+        "language":  null,
+        "stars":  0
+    },
+    {
+        "name":  "Context7Max",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Context7Max",
+        "homepage":  null,
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "download-lovable",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/download-lovable",
+        "homepage":  null,
+        "language":  "Go",
+        "stars":  0
+    },
+    {
+        "name":  "ie-las-palmas-externos",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/ie-las-palmas-externos",
+        "homepage":  null,
+        "language":  "TypeScript",
+        "stars":  0
+    },
+    {
+        "name":  "ie-las-palmas-ptd-diseno",
+        "description":  "Mock-ups e informe del Módulo Planes de Trabajo Docentes (PTD) - IE Las Palmas (Envigado)",
+        "url":  "https://github.com/maxiusofmaximus/ie-las-palmas-ptd-diseno",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "cachyOS-omarchy-hyprland-modificado",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/cachyOS-omarchy-hyprland-modificado",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "Flashcards-Quimica",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Flashcards-Quimica",
+        "homepage":  "https://maxiusofmaximus.github.io/Flashcards-Quimica/",
+        "language":  "Kotlin",
+        "stars":  0
+    },
+    {
+        "name":  "CopilotTrae",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/CopilotTrae",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "AsistenteW11",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/AsistenteW11",
+        "homepage":  null,
+        "language":  "C#",
+        "stars":  0
+    },
+    {
+        "name":  "Mathwise-Front",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Mathwise-Front",
+        "homepage":  "https://mathwise-seven.vercel.app",
+        "language":  "TypeScript",
+        "stars":  0
+    },
+    {
+        "name":  "Mathwise-Back",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Mathwise-Back",
+        "homepage":  "https://mathwise-back.vercel.app",
+        "language":  "TypeScript",
+        "stars":  0
+    },
+    {
+        "name":  "notejob",
+        "description":  "NoteJob - AI-assisted tasks, projects, and knowledge workspace",
+        "url":  "https://github.com/maxiusofmaximus/notejob",
+        "homepage":  "https://web-gules-three-10.vercel.app",
+        "language":  "TypeScript",
+        "stars":  0
+    },
+    {
+        "name":  "Components",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Components",
+        "homepage":  null,
+        "language":  "PowerShell",
+        "stars":  0
+    },
+    {
+        "name":  "AsistHub",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/AsistHub",
+        "homepage":  null,
+        "language":  "C#",
+        "stars":  0
+    },
+    {
+        "name":  "Marketing-Copilot",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Marketing-Copilot",
+        "homepage":  "https://marketing-copilot-eight.vercel.app",
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "Marketing-Insights",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Marketing-Insights",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "Sping-Project",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Sping-Project",
+        "homepage":  null,
+        "language":  "Java",
+        "stars":  0
+    },
+    {
+        "name":  "trono-2415-maximus-2026",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/trono-2415-maximus-2026",
+        "homepage":  null,
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "proyecto_admin",
+        "description":  "Usando Flask con análisis de datos",
+        "url":  "https://github.com/maxiusofmaximus/proyecto_admin",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "analisis-de-datos",
+        "description":  "Introducción al Análisis de Datos",
+        "url":  "https://github.com/maxiusofmaximus/analisis-de-datos",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "Mi-sitio-web-Talento-tech-",
+        "description":  "Todos los archivos con la página web que estamos haciendo en conjunto en la clase 10/02/2026",
+        "url":  "https://github.com/maxiusofmaximus/Mi-sitio-web-Talento-tech-",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "CSS3",
+        "description":  "Descripción del CSS3 en talento tech",
+        "url":  "https://github.com/maxiusofmaximus/CSS3",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "window-manager-ubuntu",
+        "description":  "Administrador de Ventanas para Ubuntu",
+        "url":  "https://github.com/maxiusofmaximus/window-manager-ubuntu",
+        "homepage":  null,
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "DevSecurityGuard",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/DevSecurityGuard",
+        "homepage":  null,
+        "language":  "C#",
+        "stars":  0
+    },
+    {
+        "name":  "WindowsControl",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/WindowsControl",
+        "homepage":  null,
+        "language":  "C++",
+        "stars":  0
+    },
+    {
+        "name":  "MacroApp",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/MacroApp",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "nexus-website",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/nexus-website",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "EditApp",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/EditApp",
+        "homepage":  null,
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "SecurityServer-Universal",
+        "description":  "Un servidor de seguridad universal que proporciona medidas de seguridad centralizadas y automatizadas para múltiples lenguajes de programación y frameworks.",
+        "url":  "https://github.com/maxiusofmaximus/SecurityServer-Universal",
+        "homepage":  null,
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "FullGamerOptimizer",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/FullGamerOptimizer",
+        "homepage":  null,
+        "language":  "Batchfile",
+        "stars":  0
+    },
+    {
+        "name":  "todo-app",
+        "description":  "Aplicación de lista de tareas",
+        "url":  "https://github.com/maxiusofmaximus/todo-app",
+        "homepage":  "https://todo-app-zeta-eight-94.vercel.app",
+        "language":  "TypeScript",
+        "stars":  0
+    },
+    {
+        "name":  "SatisPage",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/SatisPage",
+        "homepage":  "https://satispage.vercel.app",
+        "language":  "JavaScript",
+        "stars":  0
+    },
+    {
+        "name":  "FundacionEnsenanzaIntegral",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/FundacionEnsenanzaIntegral",
+        "homepage":  "https://fundacion-ensenanza-integral-main.vercel.app",
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "FundacionEnsenanzaIntegralGestion",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/FundacionEnsenanzaIntegralGestion",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "tasks",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/tasks",
+        "homepage":  null,
+        "language":  "Blade",
+        "stars":  0
+    },
+    {
+        "name":  "blog",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/blog",
+        "homepage":  null,
+        "language":  "PHP",
+        "stars":  0
+    },
+    {
+        "name":  "finanzas",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/finanzas",
+        "homepage":  null,
+        "language":  "Blade",
+        "stars":  0
+    },
+    {
+        "name":  "ape",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/ape",
+        "homepage":  null,
+        "language":  "PHP",
+        "stars":  0
+    },
+    {
+        "name":  "Plan-Business-Acad-mico",
+        "description":  "Página web con plan de costos del cefit para la fundación enseñanza integral",
+        "url":  "https://github.com/maxiusofmaximus/Plan-Business-Acad-mico",
+        "homepage":  null,
+        "language":  "CSS",
+        "stars":  0
+    },
+    {
+        "name":  "POO_2",
+        "description":  "Trabajo del cefit con clases padre e hija",
+        "url":  "https://github.com/maxiusofmaximus/POO_2",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "mock-up",
+        "description":  "Página del sena, una mock-up",
+        "url":  "https://github.com/maxiusofmaximus/mock-up",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "cajero-cefit",
+        "description":  "Aplicación sobre un cajero en el que tienes cuenta de ahorros, cuenta corriente, etc. para el cefit",
+        "url":  "https://github.com/maxiusofmaximus/cajero-cefit",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "db_php",
+        "description":  "Trabajo del cefit con base de datos y php",
+        "url":  "https://github.com/maxiusofmaximus/db_php",
+        "homepage":  null,
+        "language":  "PHP",
+        "stars":  0
+    },
+    {
+        "name":  "CursoPython_BraisMoure",
+        "description":  "Comenzando con el curso de Python de 50 horas",
+        "url":  "https://github.com/maxiusofmaximus/CursoPython_BraisMoure",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "CursoMaster-python",
+        "description":  "Siguiendo el curso master de python",
+        "url":  "https://github.com/maxiusofmaximus/CursoMaster-python",
+        "homepage":  null,
+        "language":  null,
+        "stars":  0
+    },
+    {
+        "name":  "tkinter-python",
+        "description":  "Aprendiendo a usar Tkinter",
+        "url":  "https://github.com/maxiusofmaximus/tkinter-python",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "MyPageCefit",
+        "description":  "Aquí yace una página de nutrición",
+        "url":  "https://github.com/maxiusofmaximus/MyPageCefit",
+        "homepage":  null,
+        "language":  "HTML",
+        "stars":  0
+    },
+    {
+        "name":  "evidencia-desempenno",
+        "description":  "Evidencia de desenpeño del cefit 1/03/2024",
+        "url":  "https://github.com/maxiusofmaximus/evidencia-desempenno",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  0
+    },
+    {
+        "name":  "POO",
+        "description":  "Base de datos y POO de un trabajo del cefit",
+        "url":  "https://github.com/maxiusofmaximus/POO",
+        "homepage":  null,
+        "language":  "Python",
+        "stars":  1
+    },
+    {
+        "name":  "universidaddb-restaurantedb",
+        "description":  "Base de datos de un trabajo del cefit",
+        "url":  "https://github.com/maxiusofmaximus/universidaddb-restaurantedb",
+        "homepage":  null,
+        "language":  null,
+        "stars":  0
+    },
+    {
+        "name":  "colegiodb",
+        "description":  "Base de datos de un trabajo del cefit",
+        "url":  "https://github.com/maxiusofmaximus/colegiodb",
+        "homepage":  null,
+        "language":  null,
+        "stars":  0
+    },
+    {
+        "name":  "Servicio_militar",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Servicio_militar",
+        "homepage":  null,
+        "language":  null,
+        "stars":  0
+    },
+    {
+        "name":  "proyecto1",
+        "description":  "Proyecto 1 del Cefit, módulo 1",
+        "url":  "https://github.com/maxiusofmaximus/proyecto1",
+        "homepage":  null,
+        "language":  "TeX",
+        "stars":  0
+    },
+    {
+        "name":  "Primer-Proyecto-Unity",
+        "description":  null,
+        "url":  "https://github.com/maxiusofmaximus/Primer-Proyecto-Unity",
+        "homepage":  null,
+        "language":  "C#",
+        "stars":  0
+    },
+    {
+        "name":  "First-project-Unity.",
+        "description":  "Project of Unity",
+        "url":  "https://github.com/maxiusofmaximus/First-project-Unity.",
+        "homepage":  null,
+        "language":  null,
+        "stars":  0
+    }
+]
